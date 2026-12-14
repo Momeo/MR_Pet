@@ -1,0 +1,19 @@
+[versions]
+spatialBom = "6.1.9"
+agp = "8.13.2"
+kotlin = "2.0.0"
+
+[libraries]
+spatial-bom = { group = "com.pico.spatial", name = "bom", version.ref = "spatialBom" }
+spatial-core = { group = "com.pico.spatial.core", name = "core" }
+spatial-ui-platform = { group = "com.pico.spatial.ui", name = "platform" }
+spatial-ui-foundation = { group = "com.pico.spatial.ui", name = "foundation" }
+spatial-ui-design = { group = "com.pico.spatial.ui", name = "design" }
+spatial-sense = { group = "com.pico.spatial.sense", name = "sense" }
+spatial-tracking = { group = "com.pico.spatial.tracking", name = "tracking" }
+
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
