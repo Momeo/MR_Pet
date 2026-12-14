@@ -48,7 +48,7 @@ version:
   # Required, max 50 characters (e.g. "1.0.0")
   name: "1.0.2"
   # Required, max 1000 characters
-  notes: "黑豆换上金色毛发。它能跟随、等待、回应抚摸和召唤，还能追逐骨头和飞盘。玩具随下颌动作一起移动。支持轨迹预览、寻回计数、收起面板和静音。"
+  notes: "MR小狗，能跟随、等待、回应抚摸和召唤，还能追逐骨头和飞盘。玩具随下颌动作一起移动。支持轨迹预览、寻回计数、收起面板和静音。"
   # Optional: contact email, max 155 bytes
   contact_email: ""
   # Optional: review notes, max 1000 characters
